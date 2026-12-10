@@ -6,7 +6,8 @@
   "scripts": {
     "test": "vitest",
     "dev": "tsx watch src/index.ts",
-    "typeorm": "tsx ./node_modules/typeorm/cli.js"
+    "typeorm": "tsx ./node_modules/typeorm/cli.js",
+    "seed": "tsx src/seed.ts"
   },
   "keywords": [],
   "author": "",
